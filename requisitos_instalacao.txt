@@ -1,0 +1,13 @@
+Requisitos para instalação (Python 3.8.10 recomendado)
+
+Comandos para instalação das bibliotecas:
+
+pip install opencv-python==4.8.0.74
+pip install cvzone==1.5.6
+pip install mediapipe==0.8.11
+pip install pyserial==3.5
+pip install flask==2.2.5
+
+Comando único:
+
+pip install opencv-python==4.8.0.74 cvzone==1.5.6 mediapipe==0.8.11 pyserial==3.5 flask==2.2.5
